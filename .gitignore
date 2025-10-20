@@ -1,0 +1,18 @@
+# dotenv
+.env
+*.env
+
+# certs (none by default, but ignore if added)
+conf/certbot/
+conf/nginx/
+
+# docker volumes (local data)
+data/
+*/data/
+**/data/
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
